@@ -11,9 +11,27 @@ export type Product = {
   videoUrl?: string
   videoId?: string
   images?: ProductImage[]
+  logo?: ProductImage
+  mock?: 'kalam-dashboard'
+  link?: { href: string; label: string }
 }
 
 export const products: Product[] = [
+  {
+    id: 'kalam',
+    title: 'KALAM: Gym Management App',
+    description:
+      'A gym management app for owners and staff. Members, plans, fees, attendance, walk-ins, staff, payroll, expenses and finance in one place, with WhatsApp messages from the gym’s own number.',
+    items: [
+      'WhatsApp receipts, renewal reminders and walk-in follow-ups, sent automatically',
+      'Fees due list, so no renewal is missed',
+      'Attendance, payroll, expenses and finance in one place',
+      'Works on phone, tablet and computer, for one branch or many',
+    ],
+    logo: { src: '/assets/kalam-logo.svg', alt: 'KALAM logo' },
+    mock: 'kalam-dashboard',
+    link: { href: '/kalam', label: 'Explore KALAM' },
+  },
   {
     id: 'pharmacy-dispensing',
     title: 'Automated Pharmacy Medicine Dispensing System',

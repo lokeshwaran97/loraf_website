@@ -2,7 +2,7 @@ export const SITE_URL = 'https://www.lorafintel.com'
 
 export const SITE_NAME = 'Loraf Intelligence'
 
-export const SITE_LEGAL_NAME = 'Loraf Intelligence Private Ltd'
+export const SITE_LEGAL_NAME = 'Loraf Intelligence Private Limited'
 
 export const SITE_TITLE =
   'Loraf Intelligence | Automation, Robotics, AI & Software Engineering'
@@ -26,5 +26,6 @@ export const navItems: NavItem[] = [
   { label: 'About', href: '#about' },
   { label: 'Services', href: '#services' },
   { label: 'Products', href: '#products' },
+  { label: 'KALAM', href: '/kalam' },
   { label: 'Contact', href: '#contact', cta: true },
 ]

@@ -39,7 +39,7 @@ export function About() {
           <span className="section__tag">About Us</span>
           <h2 className="section__title">Automation, Robotics, AI &amp; Software</h2>
           <p>
-            At Loraf Intelligence Private Ltd, we build practical systems across automation,
+            At Loraf Intelligence Private Limited, we build practical systems across automation,
             robotics, artificial intelligence, and software engineering—tailored to how your
             operations actually run.
           </p>
