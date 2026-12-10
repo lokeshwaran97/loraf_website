@@ -10,6 +10,7 @@ export function Header() {
   const onHome = pathname === '/'
 
   function hrefFor(hashHref: string) {
+    if (!hashHref.startsWith('#')) return hashHref
     return onHome ? hashHref : `/${hashHref}`
   }
 

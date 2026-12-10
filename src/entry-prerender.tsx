@@ -3,10 +3,12 @@ import { renderToString } from 'react-dom/server'
 import { HelmetProvider, type HelmetServerState } from 'react-helmet-async'
 import { MemoryRouter } from 'react-router-dom'
 import { DataRetentionPolicyPage } from './pages/DataRetentionPolicyPage'
+import { KalamPage } from './pages/KalamPage'
 import { PrivacyPolicyPage } from './pages/PrivacyPolicyPage'
 import { TermsOfServicePage } from './pages/TermsOfServicePage'
 
 const pages: Record<string, () => ReactElement> = {
+  '/kalam': () => <KalamPage />,
   '/privacy-policy': () => <PrivacyPolicyPage />,
   '/terms-of-service': () => <TermsOfServicePage />,
   '/data-retention-policy': () => <DataRetentionPolicyPage />,

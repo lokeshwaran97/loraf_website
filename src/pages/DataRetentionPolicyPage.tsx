@@ -11,7 +11,7 @@ export function DataRetentionPolicyPage() {
         <title>Data Retention Policy | {SITE_NAME}</title>
         <meta
           name="description"
-          content="Data Retention Policy for Loraf Intelligence Private Limited — how long we keep personal data and how deletion works."
+          content="Data Retention Policy of Loraf Intelligence Private Limited for our products and services, including KALAM: how long we keep personal data and how to request deletion."
         />
         <link rel="canonical" href="https://www.lorafintel.com/data-retention-policy" />
         <meta property="og:type" content="article" />
@@ -26,17 +26,21 @@ export function DataRetentionPolicyPage() {
           </p>
           <h1>Data Retention Policy</h1>
           <p className="legal-page__meta">
-            {SITE_LEGAL_NAME} · Effective date: November 27, 2026
+            {SITE_LEGAL_NAME} · Effective date: December 10, 2026
           </p>
 
           <section>
             <h2>1. Introduction</h2>
             <p>
               This Data Retention Policy explains how long Loraf Intelligence Private Limited
-              (&quot;Loraf&quot;, &quot;we&quot;, &quot;us&quot;) keeps personal data processed through our
-              application, and how we delete or anonymise it when it is no longer needed. It should be
+              (&quot;Loraf&quot;, &quot;we&quot;, &quot;us&quot;) keeps personal data across our
+              website and all our products and services, and how to ask us to delete it. It should be
               read together with our <Link to="/privacy-policy">Privacy Policy</Link> and{' '}
               <Link to="/terms-of-service">Terms of Service</Link>.
+            </p>
+            <p>
+              Products covered: <Link to="/kalam">KALAM</Link> (gym management application). When we
+              add a product, we will add its data to the table in Section 3.
             </p>
             <ul>
               <li>
@@ -50,99 +54,125 @@ export function DataRetentionPolicyPage() {
                 <strong>Contact:</strong>{' '}
                 <a href="mailto:info@lorafintel.com">info@lorafintel.com</a>
               </li>
-              <li>
-                <strong>Effective date:</strong> November 27, 2026
-              </li>
             </ul>
           </section>
 
           <section>
             <h2>2. Purpose of Retention</h2>
-            <p>We retain personal data only for as long as reasonably necessary to:</p>
+            <p>We keep personal data only as long as reasonably needed to:</p>
             <ul>
-              <li>Provide and operate the application and related services.</li>
-              <li>Maintain your account and respond to support requests.</li>
-              <li>Send WhatsApp messages as you instruct through your connected account.</li>
-              <li>Keep the service secure and prevent misuse.</li>
-              <li>Meet legal, regulatory, or contractual obligations.</li>
+              <li>Provide and run our products and services.</li>
+              <li>Keep your account working and answer support requests.</li>
+              <li>Keep our services secure and prevent misuse.</li>
+              <li>Meet legal, tax, regulatory or contract obligations.</li>
             </ul>
-            <p>
-              We do not keep personal data longer than needed for these purposes, except where the law
-              requires a longer period.
-            </p>
           </section>
 
           <section>
             <h2>3. Retention Periods</h2>
             <p>
-              The table below summarises typical retention periods. Exact timing may vary where a
-              longer period is required by law or ongoing dispute.
+              The table below shows how long we keep each kind of data. A longer period applies only
+              where the law requires it or a dispute is ongoing.
             </p>
             <div className="pharm-table-wrap legal-page__table-wrap">
               <table className="legal-page__table">
                 <thead>
                   <tr>
-                    <th>Data category</th>
+                    <th>Data</th>
                     <th>Examples</th>
-                    <th>Retention</th>
+                    <th>How long we keep it</th>
                   </tr>
                 </thead>
                 <tbody>
+                  <tr className="legal-page__table-group">
+                    <td colSpan={3}>All products and our website</td>
+                  </tr>
+                  <tr>
+                    <td>Enquiries and support</td>
+                    <td>Emails, calls and support requests</td>
+                    <td>Until the request is resolved, then up to 2 years for our records</td>
+                  </tr>
                   <tr>
                     <td>Account details</td>
-                    <td>Name, phone number, email</td>
-                    <td>While your account is active; then deleted or anonymised within 30 days of closure or deletion request</td>
+                    <td>Name, phone number, email, role</td>
+                    <td>While the account is active; deleted within 30 days of closure or a deletion request</td>
                   </tr>
                   <tr>
-                    <td>WhatsApp connection details</td>
-                    <td>Business account identifiers and access credentials from Meta</td>
-                    <td>While your WhatsApp Business account remains connected; removed when you disconnect or close your account (within 30 days)</td>
+                    <td>Technical logs</td>
+                    <td>IP address, browser, time of access, errors</td>
+                    <td>Up to 90 days, unless needed to investigate a security issue</td>
                   </tr>
-                  <tr>
-                    <td>Clients&apos; contact details</td>
-                    <td>Names and phone numbers you upload to message clients</td>
-                    <td>While needed to send messages you request and while your account is active; deleted or anonymised within 30 days of account closure or deletion request</td>
+                  <tr className="legal-page__table-group">
+                    <td colSpan={3}>KALAM (gym management application)</td>
                   </tr>
                   <tr>
                     <td>Gym member records</td>
-                    <td>Date of birth, membership plan, fee and payment status, attendance</td>
-                    <td>While your account is active; deleted or anonymised within 30 days of account closure or deletion request</td>
+                    <td>Contact details, date of birth, health notes, plan, payments and receipts, attendance</td>
+                    <td>While the gym&apos;s account is active; deleted within 30 days of closure or a deletion request</td>
                   </tr>
                   <tr>
-                    <td>Employee payslip records</td>
-                    <td>Employee name, phone number, salary and deduction details</td>
-                    <td>While your account is active, or longer only where tax or labour law requires; then deleted within 30 days</td>
+                    <td>Walk-in enquiries</td>
+                    <td>Name, phone number, follow-up dates and notes</td>
+                    <td>While the gym&apos;s account is active; deleted within 30 days of closure or a deletion request</td>
                   </tr>
                   <tr>
-                    <td>Message records</td>
-                    <td>Time sent, delivery status, and related technical logs</td>
-                    <td>While your account is active for operational and support purposes; deleted or anonymised within 30 days after account closure, unless a longer period is required by law</td>
+                    <td>Staff and payslip records</td>
+                    <td>Name, phone number, pay terms, payslips, ID proof</td>
+                    <td>While the gym&apos;s account is active, or longer only where tax or labour law requires; then deleted within 30 days</td>
                   </tr>
                   <tr>
-                    <td>Support and correspondence</td>
-                    <td>Emails and support tickets</td>
-                    <td>As long as needed to resolve the request, then up to a reasonable period for records; deleted or anonymised when no longer required</td>
+                    <td>WhatsApp connection details</td>
+                    <td>WhatsApp Business account and phone number identifiers, access token from Meta</td>
+                    <td>While the gym&apos;s WhatsApp account stays linked; removed within 30 days of unlinking or account closure</td>
+                  </tr>
+                  <tr>
+                    <td>WhatsApp message records</td>
+                    <td>Phone number, message text, replies, time, delivery status (sent, delivered, read, failed)</td>
+                    <td>While the gym&apos;s account is active; deleted within 30 days of closure or a deletion request</td>
                   </tr>
                 </tbody>
               </table>
             </div>
           </section>
 
-          <section>
-            <h2>4. Account Closure and Deletion Requests</h2>
+          <section id="delete-your-data">
+            <h2>4. How to Delete Your Data</h2>
             <p>
-              After you close your account or ask us to delete your personal data, we delete or
-              anonymise it within <strong>30 days</strong>, unless we must keep it longer to comply
-              with law, resolve disputes, or enforce our agreements.
+              Anyone whose data we hold can ask us to delete it, for any of our products. For KALAM,
+              that includes a gym owner, a gym&apos;s staff member, and a gym member or walk-in
+              visitor who received WhatsApp messages from a gym through KALAM.
+            </p>
+            <ol className="legal-page__steps">
+              <li>
+                Email <a href="mailto:info@lorafintel.com">info@lorafintel.com</a> with the subject{' '}
+                <strong>&quot;Data deletion request&quot;</strong> and the product name (for
+                example, &quot;Data deletion request: KALAM&quot;).
+              </li>
+              <li>
+                Tell us the phone number or email address the data is linked to and, for KALAM, the
+                gym&apos;s name. Say whether you want all of it deleted or only part (for example,
+                only WhatsApp messages).
+              </li>
+              <li>
+                We reply within 7 days to confirm we have your request. We may ask you to prove the
+                phone number or email is yours, so that nobody else can delete your data.
+              </li>
+              <li>
+                We delete or anonymise the data within <strong>30 days</strong> of your request and
+                email you when it is done.
+              </li>
+            </ol>
+            <p>
+              A business that closes its account with us, or a gym that unlinks its WhatsApp
+              Business account from KALAM, can ask us to delete all of its data in the same way. We
+              keep data longer only where the law requires it (for example, tax records), to resolve
+              a dispute, or to enforce our agreements, and only for as long as needed.
             </p>
             <p>
-              To request deletion, email{' '}
-              <a href="mailto:info@lorafintel.com">info@lorafintel.com</a>. We may need to verify
-              your identity before acting on the request. We aim to acknowledge and complete
-              deletion requests within 30 days.
+              WhatsApp messages already delivered stay on the recipient&apos;s phone, and Meta keeps
+              its own copies under its own policies (see Section 6). We cannot delete those.
             </p>
           </section>
-
           <section>
             <h2>5. Anonymisation and Backups</h2>
             <p>
@@ -154,9 +184,9 @@ export function DataRetentionPolicyPage() {
           </section>
 
           <section>
-            <h2>6. Meta and Third-Party Retention</h2>
+            <h2>6. Third-Party Retention (Meta for KALAM)</h2>
             <p>
-              Message delivery through WhatsApp depends on Meta Platforms. Meta may retain message
+              KALAM&apos;s WhatsApp messages are delivered by Meta Platforms. Meta may retain message
               content and related data under its own policies. Please review{' '}
               <a
                 href="https://www.whatsapp.com/legal/privacy-policy"

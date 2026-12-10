@@ -8,7 +8,7 @@ export function Hero() {
           Intelligent Solutions for a <span>Smarter Tomorrow</span>
         </h1>
         <p className="hero__subtitle">
-          Loraf Intelligence Private Ltd designs and delivers automation, robotics, AI, and software
+          Loraf Intelligence Private Limited designs and delivers automation, robotics, AI, and software
           engineering solutions that streamline operations and drive innovation across industries.
         </p>
         <div className="hero__actions">
