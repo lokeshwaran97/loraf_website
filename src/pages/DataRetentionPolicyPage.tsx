@@ -11,7 +11,7 @@ export function DataRetentionPolicyPage() {
         <title>Data Retention Policy | {SITE_NAME}</title>
         <meta
           name="description"
-          content="Data Retention Policy of Loraf Intelligence Private Limited for our products and services, including KALAM: how long we keep personal data and how to request deletion."
+          content="Data Retention Policy of Loraf Intelligence Private Limited for our products and services, including KALAM and Social CRM: how long we keep personal data and how to request deletion."
         />
         <link rel="canonical" href="https://www.lorafintel.com/data-retention-policy" />
         <meta property="og:type" content="article" />
@@ -26,7 +26,7 @@ export function DataRetentionPolicyPage() {
           </p>
           <h1>Data Retention Policy</h1>
           <p className="legal-page__meta">
-            {SITE_LEGAL_NAME} · Effective date: December 10, 2026
+            {SITE_LEGAL_NAME} · Effective date: December 23, 2026
           </p>
 
           <section>
@@ -39,8 +39,9 @@ export function DataRetentionPolicyPage() {
               <Link to="/terms-of-service">Terms of Service</Link>.
             </p>
             <p>
-              Products covered: <Link to="/kalam">KALAM</Link> (gym management application). When we
-              add a product, we will add its data to the table in Section 3.
+              Products covered: <Link to="/kalam">KALAM</Link> (gym management application) and
+              Social CRM (Instagram and WhatsApp management application; see its{' '}
+              <Link to="/socialcrm/privacy-policy">Privacy Policy</Link>). When we add a product, we will add its data to the table in Section 3.
             </p>
             <ul>
               <li>
@@ -130,6 +131,34 @@ export function DataRetentionPolicyPage() {
                     <td>Phone number, message text, replies, time, delivery status (sent, delivered, read, failed)</td>
                     <td>While the gym&apos;s account is active; deleted within 30 days of closure or a deletion request</td>
                   </tr>
+                  <tr className="legal-page__table-group">
+                    <td colSpan={3}>Social CRM (Instagram and WhatsApp management application)</td>
+                  </tr>
+                  <tr>
+                    <td>Instagram and WhatsApp access tokens</td>
+                    <td>Tokens from Meta that let Social CRM act for the connected account</td>
+                    <td>While the account stays connected; removed from its record as soon as the business disconnects it</td>
+                  </tr>
+                  <tr>
+                    <td>Connected account details</td>
+                    <td>Instagram account ID and username, WhatsApp Business account and phone number identifiers</td>
+                    <td>While the business&apos;s account is active, including after it disconnects Instagram or WhatsApp; deleted within 30 days of closure or a deletion request</td>
+                  </tr>
+                  <tr>
+                    <td>Messages and comments</td>
+                    <td>Instagram and WhatsApp messages, Instagram comments, sender&apos;s ID, phone number or name, time, delivery status</td>
+                    <td>While the business&apos;s account is active, including after it disconnects Instagram or WhatsApp; deleted within 30 days of closure or a deletion request</td>
+                  </tr>
+                  <tr>
+                    <td>Contacts, leads and team records</td>
+                    <td>Contact details, opt-in status, leads, notes, tasks, tags, log of team actions</td>
+                    <td>While the business&apos;s account is active; deleted within 30 days of closure or a deletion request</td>
+                  </tr>
+                  <tr>
+                    <td>Posts and campaigns</td>
+                    <td>Posts, uploaded photos and videos, post performance, message templates, broadcasts and their recipients</td>
+                    <td>While the business&apos;s account is active; deleted within 30 days of closure or a deletion request</td>
+                  </tr>
                 </tbody>
               </table>
             </div>
@@ -140,22 +169,25 @@ export function DataRetentionPolicyPage() {
             <p>
               Anyone whose data we hold can ask us to delete it, for any of our products. For KALAM,
               that includes a gym owner, a gym&apos;s staff member, and a gym member or walk-in
-              visitor who received WhatsApp messages from a gym through KALAM.
+              visitor who received WhatsApp messages from a gym through KALAM. For Social CRM, that
+              includes a business&apos;s team members and anyone who messaged the business, commented
+              on its Instagram posts or received its WhatsApp messages.
             </p>
             <ol className="legal-page__steps">
               <li>
                 Email <a href="mailto:info@lorafintel.com">info@lorafintel.com</a> with the subject{' '}
                 <strong>&quot;Data deletion request&quot;</strong> and the product name (for
-                example, &quot;Data deletion request: KALAM&quot;).
+                example, &quot;Data deletion request: KALAM&quot; or &quot;Data deletion request:
+                Social CRM&quot;).
               </li>
               <li>
-                Tell us the phone number or email address the data is linked to and, for KALAM, the
-                gym&apos;s name. Say whether you want all of it deleted or only part (for example,
+                Tell us the phone number, email address or Instagram username the data is linked to,
+                and the name of the gym (for KALAM) or business (for Social CRM). Say whether you want all of it deleted or only part (for example,
                 only WhatsApp messages).
               </li>
               <li>
                 We reply within 7 days to confirm we have your request. We may ask you to prove the
-                phone number or email is yours, so that nobody else can delete your data.
+                phone number, email or Instagram account is yours, so that nobody else can delete your data.
               </li>
               <li>
                 We delete or anonymise the data within <strong>30 days</strong> of your request and
@@ -164,7 +196,8 @@ export function DataRetentionPolicyPage() {
             </ol>
             <p>
               A business that closes its account with us, or a gym that unlinks its WhatsApp
-              Business account from KALAM, can ask us to delete all of its data in the same way. We
+              Business account from KALAM, or a business that disconnects Instagram or WhatsApp from
+              Social CRM, can ask us to delete all of its data in the same way. We
               keep data longer only where the law requires it (for example, tax records), to resolve
               a dispute, or to enforce our agreements, and only for as long as needed.
             </p>
@@ -184,10 +217,19 @@ export function DataRetentionPolicyPage() {
           </section>
 
           <section>
-            <h2>6. Third-Party Retention (Meta for KALAM)</h2>
+            <h2>6. Third-Party Retention (Meta)</h2>
             <p>
-              KALAM&apos;s WhatsApp messages are delivered by Meta Platforms. Meta may retain message
-              content and related data under its own policies. Please review{' '}
+              KALAM&apos;s WhatsApp messages, and Social CRM&apos;s WhatsApp and Instagram messages and
+              posts, are delivered by Meta Platforms. Meta may retain this content and related data
+              under its own policies. Please review the{' '}
+              <a
+                href="https://www.facebook.com/privacy/policy/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Meta Privacy Policy
+              </a>{' '}
+              and{' '}
               <a
                 href="https://www.whatsapp.com/legal/privacy-policy"
                 target="_blank"

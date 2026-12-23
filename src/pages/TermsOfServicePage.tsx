@@ -11,7 +11,7 @@ export function TermsOfServicePage() {
         <title>Terms of Service | {SITE_NAME}</title>
         <meta
           name="description"
-          content="Terms of Service of Loraf Intelligence Private Limited for our products and services, including KALAM."
+          content="Terms of Service of Loraf Intelligence Private Limited for our products and services, including KALAM and Social CRM."
         />
         <link rel="canonical" href="https://www.lorafintel.com/terms-of-service" />
         <meta property="og:type" content="article" />
@@ -26,7 +26,7 @@ export function TermsOfServicePage() {
           </p>
           <h1>Terms of Service</h1>
           <p className="legal-page__meta">
-            {SITE_LEGAL_NAME} · Effective date: December 10, 2026
+            {SITE_LEGAL_NAME} · Effective date: December 23, 2026
           </p>
 
           <section>
@@ -59,6 +59,10 @@ export function TermsOfServicePage() {
                   <Link to="/kalam">KALAM</Link>
                 </strong>
                 : a gym management application (Section 11.1).
+              </li>
+              <li>
+                <strong>Social CRM</strong>: an Instagram and WhatsApp management application (Section
+                11.2).
               </li>
             </ul>
             <p>
@@ -226,6 +230,60 @@ export function TermsOfServicePage() {
               <strong>Message charges.</strong> WhatsApp message charges are billed by Meta directly
               to the payment method the gym adds in its WhatsApp Business account. Loraf does not pay
               or collect these charges.
+            </p>
+
+            <h3 id="social-crm">11.2 Social CRM</h3>
+            <p>
+              Social CRM is an application made by Loraf Intelligence Private Limited. It lets a
+              business and its team manage Instagram and WhatsApp messages, Instagram comments and
+              posts, contacts, leads and WhatsApp campaigns. The business&apos;s own customers do not
+              sign in to Social CRM. The{' '}
+              <Link to="/socialcrm/privacy-policy">Social CRM Privacy Policy</Link> explains how it
+              handles personal data.
+            </p>
+            <p>
+              <strong>Connected accounts.</strong> A business may connect only Instagram and WhatsApp
+              Business accounts that it owns or is authorised to manage. By connecting an account, it
+              allows Social CRM to receive that account&apos;s messages and comments, and to send
+              messages, reply to comments and publish posts when its team asks. The business can
+              disconnect an account at any time on the Channels page.
+            </p>
+            <p>
+              <strong>Messages and posts.</strong> The business is responsible for everything its
+              team sends or publishes through Social CRM, and for having the rights to the photos,
+              videos and text it uses. It must send WhatsApp campaigns only to people who have agreed
+              to receive them, mark a contact as opted in only when that is true, and respect every
+              request to stop. Meta limits when a business may message a person and must approve
+              WhatsApp message templates.
+            </p>
+            <p>
+              <strong>Meta&apos;s terms.</strong> Social CRM depends on Instagram and the WhatsApp
+              Business Platform, which Meta Platforms provides. By connecting an account, the business
+              agrees to follow the{' '}
+              <a
+                href="https://help.instagram.com/581066165581870"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Instagram Terms of Use
+              </a>
+              , the{' '}
+              <a
+                href="https://www.whatsapp.com/legal/business-terms"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                WhatsApp Business Terms of Service
+              </a>{' '}
+              and Meta&apos;s messaging and commerce policies, as they apply to the accounts it
+              connects. Meta may limit, suspend or ban an account at any time. We are not responsible
+              for Meta&apos;s decisions or for interruptions in Meta&apos;s services, and we may
+              suspend the related Social CRM features for a business whose account Meta suspends.
+            </p>
+            <p>
+              <strong>Message charges.</strong> WhatsApp message charges are billed by Meta directly
+              to the payment method the business adds in its WhatsApp Business account. Loraf does not
+              pay or collect these charges.
             </p>
           </section>
 

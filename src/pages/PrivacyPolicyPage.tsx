@@ -11,7 +11,7 @@ export function PrivacyPolicyPage() {
         <title>Privacy Policy | {SITE_NAME}</title>
         <meta
           name="description"
-          content="Privacy Policy of Loraf Intelligence Private Limited for our website, products and services, including KALAM: how we collect, use and protect personal data."
+          content="Privacy Policy of Loraf Intelligence Private Limited for our website, products and services, including KALAM and Social CRM: how we collect, use and protect personal data."
         />
         <link rel="canonical" href="https://www.lorafintel.com/privacy-policy" />
         <meta property="og:type" content="article" />
@@ -26,7 +26,7 @@ export function PrivacyPolicyPage() {
           </p>
           <h1>Privacy Policy</h1>
           <p className="legal-page__meta">
-            {SITE_LEGAL_NAME} · Effective date: December 10, 2026
+            {SITE_LEGAL_NAME} · Effective date: December 23, 2026
           </p>
 
           <section>
@@ -47,10 +47,17 @@ export function PrivacyPolicyPage() {
                 : a gym management application. KALAM is a product of Loraf Intelligence Private
                 Limited. Details specific to KALAM are in Section 5.
               </li>
+              <li>
+                <strong>Social CRM</strong>: an application businesses use to manage their Instagram
+                and WhatsApp messages, comments, contacts, leads, posts and campaigns. Details
+                specific to it are in the{' '}
+                <Link to="/socialcrm/privacy-policy">Social CRM Privacy Policy</Link>, which applies
+                if it differs from this one.
+              </li>
             </ul>
             <p>
-              When we add a new product, we will list it here and add a section for anything
-              specific to it.
+              When we add a new product, we will list it here and explain anything specific to it, in
+              a section of this policy or on its own page.
             </p>
             <ul>
               <li>
@@ -202,6 +209,10 @@ export function PrivacyPolicyPage() {
                 account and deliver its messages.
               </li>
               <li>
+                <strong>Meta Platforms (Social CRM):</strong> to connect a business&apos;s Instagram
+                and WhatsApp accounts, deliver messages and replies, and publish posts.
+              </li>
+              <li>
                 <strong>Legal requirements:</strong> where a court, government authority or law
                 requires it, or to protect our rights and users&apos; safety.
               </li>
@@ -220,7 +231,8 @@ export function PrivacyPolicyPage() {
               is closed or deletion is requested, we delete or anonymise the data within 30 days,
               unless the law requires us to keep it longer. To request deletion for any of our
               products, email <a href="mailto:info@lorafintel.com">info@lorafintel.com</a> and name
-              the product (for example, &quot;Data deletion request: KALAM&quot;). The step-by-step
+              the product (for example, &quot;Data deletion request: KALAM&quot; or
+              &quot;Data deletion request: Social CRM&quot;). The step-by-step
               instructions are in{' '}
               <Link to="/data-retention-policy#delete-your-data">How to delete your data</Link>.
             </p>
