@@ -5,6 +5,7 @@ import { MemoryRouter } from 'react-router-dom'
 import { DataRetentionPolicyPage } from './pages/DataRetentionPolicyPage'
 import { KalamPage } from './pages/KalamPage'
 import { PrivacyPolicyPage } from './pages/PrivacyPolicyPage'
+import { SocialCrmPrivacyPolicyPage } from './pages/SocialCrmPrivacyPolicyPage'
 import { TermsOfServicePage } from './pages/TermsOfServicePage'
 
 const pages: Record<string, () => ReactElement> = {
@@ -12,6 +13,7 @@ const pages: Record<string, () => ReactElement> = {
   '/privacy-policy': () => <PrivacyPolicyPage />,
   '/terms-of-service': () => <TermsOfServicePage />,
   '/data-retention-policy': () => <DataRetentionPolicyPage />,
+  '/socialcrm/privacy-policy': () => <SocialCrmPrivacyPolicyPage />,
 }
 
 export const routes = Object.keys(pages)
